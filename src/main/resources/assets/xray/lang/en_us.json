@@ -1,0 +1,7 @@
+{
+  "key.categories.xray": "Xray",
+  "key.xray.toggle": "Toggle Xray",
+  "key.xray.open_config": "Open Xray Config",
+  "message.xray.enabled": "Xray enabled",
+  "message.xray.disabled": "Xray disabled"
+}
